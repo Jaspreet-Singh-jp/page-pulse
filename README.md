@@ -41,7 +41,7 @@ Built for the **Digital Heroes SDE Qualification Task**.
 4. Run test suite:
     pytest
 
-📡 API Contract
+## 📡 API Contract
 Endpoint: POST /api/audit
 Request Body (application/json):
 {
@@ -62,24 +62,26 @@ Success Response (200 OK):
   "health_score": 60,
   "recommendations": [
     "❌ Missing Meta Description. Add a meta description under 160 characters to boost search CTR.",
-    "❌ Missing H1 tag. Include exactly one <h1> heading for proper document structure."
+    "❌ Missing H1 tag. Include exactly one heading for proper document structure."
   ]
 }
 
-💡 3 Key Architectural & Design Decisions
-1. FastAPI over Django/Flask:
+## 3 Key Architectural & Design Decisions
+## 1. FastAPI over Django/Flask:
+
     FastAPI was chosen for its asynchronous capabilities, Pydantic type validation, and minimal boilerplate. It automatically generates API documentation and enforces   
     strict request/response schemas, ensuring high API design standards.
 
-2. Algorithmic Health Scoring & DOM Cleaning:
+## 2. Algorithmic Health Scoring & DOM Cleaning:
+
     Rather than performing a naive regex count on raw HTML, the scraper strips all non-visible structural tags (<script>, <style>) before extracting text to ensure word  
     count accuracy. It then pipes the extracted metrics through an algorithmic scoring engine to return actionable SEO and accessibility recommendations (e.g., punishing 
     missing alt text or slow response times).
 
-3. Multi-Tenant Data Privacy via LocalStorage & Client-Side JSON Export:
+## 3. Multi-Tenant Data Privacy via LocalStorage & Client-Side JSON Export:
     To provide an enterprise-grade user experience without enforcing a database login architecture, the frontend utilizes browser localStorage to save "Recent Audits".   
     This guarantees multi-tenant data privacy, as User A's history is physically isolated from User B's browser cache. Additionally, a client-side JSON export feature 
     was engineered to allow data portability.
 
-AI Usage Statement:
+# AI Usage Statement:
 AI assistance was utilized during the architecture phase to assist in drafting modern Tailwind CSS component layouts, scaffolding initial pytest assertions, and optimizing regex edge cases for DOM stripping. Following generation, all Python code was manually refactored, type-annotated, tested against edge case timeouts, and wrapped in strict FastAPI exception handlers. AI was also utilized to architect the client-side localStorage array logic to ensure secure multi-tenant data isolation.
