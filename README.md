@@ -84,4 +84,4 @@ Success Response (200 OK):
     was engineered to allow data portability.
 
 # AI Usage Statement:
-AI assistance was utilized during the architecture phase to assist in drafting modern Tailwind CSS component layouts, scaffolding initial pytest assertions, and optimizing regex edge cases for DOM stripping. Following generation, all Python code was manually refactored, type-annotated, tested against edge case timeouts, and wrapped in strict FastAPI exception handlers. AI was also utilized to architect the client-side localStorage array logic to ensure secure multi-tenant data isolation.
+AI assistance was utilised during the architecture phase to assist in drafting modern Tailwind CSS component layouts, scaffolding initial pytest assertions, and optimising regex edge cases for DOM stripping. Following generation, all Python code was manually refactored, type-annotated, tested against edge case timeouts, and wrapped in strict FastAPI exception handlers. AI was also utilised to architect the client-side localStorage array logic to ensure secure multi-tenant data isolation.
